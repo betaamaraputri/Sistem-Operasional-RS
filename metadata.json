@@ -1,0 +1,5 @@
+{
+  "name": "HospitalOps AI Agent",
+  "description": "An intelligent hospital operations orchestrator that routes user requests to specialized sub-agents for patient management, scheduling, records, and billing.",
+  "requestFramePermissions": []
+}
